@@ -5,9 +5,8 @@
 Estudante de Sistemas de Informação | Suporte de TI | Cybersecurity
 </h3>
 
-<p align="center">
-  Apaixonado por tecnologia, infraestrutura, redes e segurança da informação.
-</p>
+
+
 
 ---
 
@@ -16,7 +15,7 @@ Estudante de Sistemas de Informação | Suporte de TI | Cybersecurity
 - 🎓 Estudante de **Sistemas de Informação**
 - 💻 Trabalho com **Suporte de TI**
 - 🔐 Buscando me especializar em **Cybersecurity**
-- 🌐 Estudando e aprimorando meus conhecimentos em **Redes de Computadores**
+- 🌐 Estudando e aprimorando meus conhecimentos em **Cybersecurity**
 - 🐧 Utilizo **Linux** no dia a dia
 - 🚀 Desenvolvendo projetos para aprimorar meus conhecimentos em desenvolvimento e infraestrutura
 - 📚 Sempre buscando aprender novas tecnologias e conceitos de segurança da informação
